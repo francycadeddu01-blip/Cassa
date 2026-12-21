@@ -1,0 +1,22 @@
+{
+  "name": "Cassa giornaliera",
+  "short_name": "Cassa",
+  "description": "Incassi e spese di ogni giorno",
+  "lang": "it",
+  "id": "./",
+  "start_url": "./#oggi",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a0f1f",
+  "theme_color": "#1a0f1f",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Nuovo incasso", "short_name": "Incasso", "url": "./#aggiungi", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Movimenti", "url": "./#movimenti", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}
